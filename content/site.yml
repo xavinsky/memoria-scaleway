@@ -1,0 +1,98 @@
+# Menu principal : ordre des onglets et, pour chaque onglet, ses groupes (= sous-dossiers de content/<key>/).
+# type : sections (défaut), accueil (content/accueil.md), lexique.
+
+title: Memoria Scaleway
+
+# Réglages du moteur de publication (moteur-publication). Les chemins sont relatifs à la racine du dépôt.
+moteur:
+  groupe: groupe_tekio
+  nom: MemorIA Scaleway
+  cle: memoscw                    # préfixe des préférences du navigateur (zoom, thème, menu)
+  depot: .
+  generateur: memoria-scaleway build/build.py
+  url: https://tekio.org/memoria-scaleway/
+  titre: "MemorIA Scaleway : aide-mémoire Scaleway pour la data, l'IA et le DevOps"
+  description: "Aide-mémoire Scaleway en français : architectures data et IA, DevOps, plateforme, syntaxes scw, Terraform et SQL, fiches produits et lexique."
+  description_donnees: "Aide-mémoire Scaleway en français : architectures data et IA, DevOps, plateforme, syntaxes, fiches produits et lexique."
+  marque: "<div class=\"marque\"><a href=\"./\" title=\"Accueil\">Memoria<sup>SCW</sup></a></div>"
+  libelle_aka: Anciennement
+  lexique_intro: Termes, sigles et noms de produits
+  lexique_titre: "Lexique Scaleway : termes, sigles et anciens noms"
+  lexique_description: "Lexique Scaleway en français : {n} termes, sigles et anciens noms de produits, chacun relié à la section qui le détaille."
+  titres_pages:
+    produits: "{titre} : fiche produit Scaleway"
+    "*": "{titre} : {rubrique} sur Scaleway"
+  descriptions_pages:
+    "*": "{titre} : {rubrique} sur Scaleway, dans l'aide-mémoire {nom}."
+  extensions: [marqueurs, fiches]
+  marqueurs:
+    SOMMEIL: ["dormant", "🧊", "Projet en sommeil : dépôt non archivé, sans développement actif depuis plus d'un an. Déconseillé pour un nouveau projet."]
+    PREVERSION: ["preview", "préversion", "Préversion : bêta ou alpha, sans engagement de disponibilité. Elle peut changer ou être arrêtée : à éviter en production."]
+    DECONSEILLE: ["discouraged", "déconseillé", "Déconseillé : hors de la pratique standard, ou pérennité incertaine. L'explication figure dans le texte."]
+
+pages:
+  - key: accueil
+    label: Accueil
+    type: accueil
+
+  - key: architectures-data
+    label: Architectures Data
+    groups:
+      stockage: Stockage & bases de données
+      patterns: Patterns
+
+  - key: architectures-ia
+    label: Architectures IA
+    groups:
+      genai: IA générative
+
+  - key: devops
+    label: DevOps
+    groups:
+      cicd: Chaîne CI/CD
+      iac: Infrastructure as Code
+      exploitation: Exploitation
+      poste: Poste de développement
+
+  - key: plateforme
+    label: Plateforme
+    groups:
+      infrastructure: Infrastructure
+      iam-securite: IAM & Sécurité
+      exploitation: Exploitation
+
+  - key: syntaxes
+    label: Syntaxes
+    groups:
+      cli: CLI
+      sql: SQL
+      code: Code
+
+  - key: apis
+    label: APIs & SDK
+    groups:
+      fondamentaux: Fondamentaux
+      services: Par service
+
+  - key: produits
+    label: Produits
+    groups:
+      data: Data
+      ia: IA
+      devops: DevOps
+      plateforme: Plateforme
+      autres: Autres
+
+  - key: hors-catalogue
+    label: Hors catalogue
+    groups:
+      manques: Sans produit Scaleway
+
+  - key: refs
+    label: Refs
+    groups:
+      docs: Documentation
+
+  - key: lexique
+    label: Lexique
+    type: lexique
